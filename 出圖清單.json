@@ -1,0 +1,29 @@
+[
+  {
+    "id": "IMG-001",
+    "section": "初心（為什麼走進這一行）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm, gentle editorial illustration of a Taiwanese woman in her thirties sitting by a sunlit window in the afternoon, quietly arranging old family photographs on a wooden table, soft golden light, expression tender yet resolute, a small vase of white lilies nearby, muted warm palette of cream, amber and soft orange, hopeful rather than sorrowful mood, painterly texture, no text, no logos.",
+    "zh": "2005 年接連送走家人的那一年：窗邊整理家人舊照片，溫柔而堅定。"
+  },
+  {
+    "id": "IMG-002",
+    "section": "生活事蹟・家族背景",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Nostalgic illustration of a small family-run metal machining workshop in 1980s–90s Taiwan, an old lathe and cutting tools on a workbench, neatly stacked steel parts, afternoon sun streaming through a high window with dust in the light beams, warm amber and rust tones, sense of craftsmanship and careful cost control across three generations, painterly editorial style, no people faces in focus, no text, no logos.",
+    "zh": "三代機械車刀五金鐵工廠：車床、零件與午後陽光。"
+  },
+  {
+    "id": "IMG-003",
+    "section": "生活事蹟・十年業務",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Bright, friendly illustration of a young Taiwanese woman in a neat department-store uniform warmly explaining something to a customer across a clean, well-lit counter, early-2000s department store ambience, soft cheerful lighting, palette of cream, sunny yellow and orange with navy accents, approachable and trustworthy mood, painterly editorial style, no text, no logos, no brand names.",
+    "zh": "豐原百貨 6 年、銀行信用卡業務 4 年：在明亮櫃檯前親切為客人說明。"
+  }
+]
